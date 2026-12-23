@@ -42,6 +42,7 @@ public final class KaasCore extends JavaPlugin {
 
         // Services
         clanService.loadClans();
+        saveDefaultConfig();
         messageFormatter.loadMessages();
     }
 
